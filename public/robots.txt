@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Concept Redesign Demonstration sitemap (replace domain prior to production deployment)
+Sitemap: https://weldtool-concept.example/sitemap.xml

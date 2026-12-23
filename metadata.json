@@ -1,0 +1,6 @@
+{
+  "name": "WeldTool 2.0",
+  "description": "Concept redesign of WeldTool Technologies by Orion Fx — a modern B2B specialty welding alloy e-commerce platform, technical documentation hub, and RFQ workflow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
