@@ -6,14 +6,20 @@ import type {
   TechnicalDocument,
 } from '../types';
 
+import heroImg from '../assets/images/hero_aerospace_welding_1798042820049.jpg';
+import nickelImg from '../assets/images/alloy_nickel_spool_1798042822232.jpg';
+import titaniumImg from '../assets/images/alloy_titanium_rods_1798042821061.jpg';
+import stainlessAluminumImg from '../assets/images/alloy_stainless_aluminum_1798042823135.jpg';
+import brazingCopperImg from '../assets/images/alloy_brazing_copper_1798042822318.jpg';
+import facilityImg from '../assets/images/facility_quality_lab_1798042822304.jpg';
+
 export const MEDIA = {
-  hero: '/src/assets/images/hero_aerospace_welding_1798042820049.jpg',
-  nickel: '/src/assets/images/alloy_nickel_spool_1798042822232.jpg',
-  titanium: '/src/assets/images/alloy_titanium_rods_1798042821061.jpg',
-  stainlessAluminum:
-    '/src/assets/images/alloy_stainless_aluminum_1798042823135.jpg',
-  brazingCopper: '/src/assets/images/alloy_brazing_copper_1798042822318.jpg',
-  facility: '/src/assets/images/facility_quality_lab_1798042822304.jpg',
+  hero: heroImg,
+  nickel: nickelImg,
+  titanium: titaniumImg,
+  stainlessAluminum: stainlessAluminumImg,
+  brazingCopper: brazingCopperImg,
+  facility: facilityImg,
 } as const;
 
 export const ALLOY_CATEGORIES: AlloyCategory[] = [

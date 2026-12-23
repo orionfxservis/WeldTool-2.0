@@ -41,7 +41,14 @@ export function SeoHead({
     setMeta('meta[name="twitter:title"]', 'content', fullTitle);
     setMeta('meta[name="twitter:description"]', 'content', description);
 
-    const canonicalUrl = `${window.location.origin}${canonicalPath}`;
+    const origin =
+      typeof window !== 'undefined' &&
+      window.location.origin &&
+      window.location.origin !== 'null' &&
+      /^https?:\/\//.test(window.location.origin)
+        ? window.location.origin
+        : 'https://weldtool-concept.example';
+    const canonicalUrl = `${origin}${canonicalPath}`;
     let link = document.querySelector('link[rel="canonical"]');
     if (!link) {
       link = document.createElement('link');
