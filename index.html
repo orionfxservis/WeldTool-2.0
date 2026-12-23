@@ -10,13 +10,19 @@
     />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="WeldTool 2.0" />
-    <meta property="og:title" content="WeldTool 2.0 – Specialty Welding Alloys &amp; Precision Metals" />
+    <meta
+      property="og:title"
+      content="WeldTool 2.0 – Specialty Welding Alloys &amp; Precision Metals"
+    />
     <meta
       property="og:description"
       content="Modern B2B industrial demonstration platform for aerospace, defense, energy, and precision welding filler metals. Prepared by Orion Fx."
     />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="WeldTool 2.0 – Specialty Welding Alloys &amp; Precision Metals" />
+    <meta
+      name="twitter:title"
+      content="WeldTool 2.0 – Specialty Welding Alloys &amp; Precision Metals"
+    />
     <meta
       name="twitter:description"
       content="Explore specialty welding filler metals, nickel, titanium, aluminum, stainless, and brazing alloys. Request a quote online."
@@ -29,6 +35,7 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="./style.css" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -41,7 +48,7 @@
         },
         "potentialAction": {
           "@type": "SearchAction",
-          "target": "/products?q={search_term_string}",
+          "target": "?q={search_term_string}",
           "query-input": "required name=search_term_string"
         }
       }
@@ -49,6 +56,12 @@
   </head>
   <body class="bg-white text-[#10243A] antialiased selection:bg-[#F28C28]/25 selection:text-[#10243A]">
     <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <noscript>
+      <div style="padding: 2rem; font-family: system-ui, sans-serif; color: #10243A; text-align: center;">
+        <h1>WeldTool 2.0</h1>
+        <p>Please enable JavaScript to view the interactive specialty welding alloy catalogue and quote builder.</p>
+      </div>
+    </noscript>
+    <script src="./script.js" defer></script>
   </body>
 </html>
